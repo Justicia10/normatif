@@ -1,0 +1,442 @@
+[
+  {
+    "id": "art-cover",
+    "text": "Empat siswa SD berseragam merah putih melambai dengan gembira di depan sekolah yang rapi dan tertib.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-guide",
+    "text": "Seorang siswi menunjuk papan bertuliskan Ayo Belajar.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-menu-guide",
+    "text": "Seorang siswa melambai di samping buku NORMATIF.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-detective",
+    "text": "Anak detektif bertopi memegang kaca pembesar, dikelilingi tanda tanya.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-roleplay-kids",
+    "text": "Dua siswa bermain peran di atas panggung kelas.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-quiz-kids",
+    "text": "Tiga siswa mengangkat tangan dan berpikir di depan papan kuis.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-celebrate",
+    "text": "Dua siswa bersorak gembira di samping medali Duta Norma.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-trophy",
+    "text": "Medali bintang Duta Norma Berpikir Kritis.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-b1-orderly",
+    "text": "Siswa berbaris rapi menunggu giliran di kantin sekolah.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-b1-trash",
+    "text": "Seorang siswi membuang sampah ke tempat sampah. Lingkungan menjadi bersih.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-b1-chaos",
+    "text": "Beberapa siswa saling dorong dan berteriak di antrean kantin.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-b1-rules",
+    "text": "Seorang siswa berlari di lorong sekolah di dekat tulisan Patuhi Aturan. Teman-temannya terkejut.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-norm-agama",
+    "text": "Seorang anak menangkupkan tangan dengan tenang dan khusyuk.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-norm-kesusilaan",
+    "text": "Seorang anak tersenyum dengan hati yang bersinar, tanda hati nurani yang baik.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-norm-kesopanan",
+    "text": "Seorang anak menyapa ibunya dengan sopan dan ramah di rumah.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-norm-hukum",
+    "text": "Timbangan keadilan, buku undang-undang, dan lampu lalu lintas.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-case-ibadah",
+    "text": "Jam sudah berbunyi, tetapi seorang anak tetap asyik bermain gim di sofa.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-case-jujur",
+    "text": "Vas pecah di lantai. Seorang anak menyembunyikan tangan di belakang punggung saat ibunya bertanya.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-case-kasar",
+    "text": "Seorang anak berbicara kasar dengan suara keras kepada ibunya yang sedih.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-case-lalulintas",
+    "text": "Pengendara motor melaju saat lampu lalu lintas menyala merah.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-comic-1",
+    "text": "Seorang siswa tiba-tiba masuk ke depan antrean kantin.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-comic-2",
+    "text": "Siswi yang sedang mengantre mengangkat tangan dan mengingatkan temannya.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-comic-3",
+    "text": "Seorang teman melihat kejadian sambil memegang dagu dan ragu-ragu.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-comic-4",
+    "text": "Ketua kelas berselempang datang menengahi, dan semua kembali tersenyum.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-role-1",
+    "text": "Siswa yang menyerobot antrean, bersedekap dengan wajah yakin.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-role-2",
+    "text": "Siswi yang sedang mengantre, mengangkat tangan untuk mengingatkan.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-role-3",
+    "text": "Teman yang melihat kejadian, berpikir sambil memegang dagu.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-role-4",
+    "text": "Ketua kelas berselempang emas yang mengajak teman-teman rukun.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-q1",
+    "text": "Seorang siswi dengan ramah mengajak temannya membuang sampah pada tempatnya.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-q2",
+    "text": "Buku NORMA berisi daftar aturan untuk bertingkah laku.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-q3",
+    "text": "Anak-anak bergandengan dengan gembira di lingkungan yang rukun.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-q4",
+    "text": "Seorang siswi berbicara dengan sopan kepada gurunya.",
+    "role": "narrator"
+  },
+  {
+    "id": "art-q5",
+    "text": "Dua anak bertengkar dengan wajah marah.",
+    "role": "narrator"
+  },
+  {
+    "id": "apa-norma",
+    "text": "Norma adalah aturan atau ketentuan yang dibuat dan disepakati untuk mengatur perilaku manusia dalam kehidupan sehari-hari agar tercipta kehidupan yang tertib, aman, damai, dan harmonis. Norma membantu kita mengetahui perbuatan yang boleh dilakukan dan tidak boleh dilakukan ketika hidup bersama orang lain.",
+    "role": "narrator"
+  },
+  {
+    "id": "pembahasan-1",
+    "text": "Apa yang terjadi apabila semua orang tidak mematuhi aturan? Kehidupan akan menjadi tidak tertib, tidak aman, dan sering terjadi perselisihan karena setiap orang bertindak sesuka hati tanpa memperhatikan hak dan kepentingan orang lain.",
+    "role": "narrator"
+  },
+  {
+    "id": "pembahasan-2",
+    "text": "Mengapa kita membutuhkan aturan dalam kehidupan? Karena aturan menjadi pedoman dalam bertingkah laku agar kehidupan berjalan tertib, aman, nyaman, dan harmonis serta setiap orang dapat saling menghormati dan menghargai.",
+    "role": "narrator"
+  },
+  {
+    "id": "pembahasan-3",
+    "text": "Apa akibatnya jika seseorang melanggar aturan? Seseorang dapat merugikan diri sendiri maupun orang lain, mengganggu ketertiban, serta mendapatkan teguran atau sanksi sesuai dengan aturan yang berlaku.",
+    "role": "narrator"
+  },
+  {
+    "id": "norma-agama",
+    "text": "Norma Agama. Aturan hidup yang berasal dari ajaran Tuhan dan ajaran agama yang dianut. Sumber aturan: Ajaran Tuhan dan ajaran agama yang dianut. Contoh pelanggaran: tidak melaksanakan kewajiban beribadah. Konsekuensi atau sanksi: Konsekuensi moral dan keagamaan menurut ajaran agama masing-masing. Setiap agama mengajarkan kebaikan dan kewajiban kepada pemeluknya. Menaati norma agama berarti menjalankan ajaran agama yang kita anut dan menghormati teman yang beragama lain.",
+    "role": "narrator"
+  },
+  {
+    "id": "norma-kesusilaan",
+    "text": "Norma Kesusilaan. Aturan hidup yang berasal dari hati nurani tentang baik dan buruk. Sumber aturan: Hati nurani dan nilai moral. Contoh pelanggaran: berkata tidak jujur. Konsekuensi atau sanksi: Rasa bersalah, penyesalan, atau penilaian moral dari diri sendiri dan orang lain. Hati nurani membantu kita membedakan perbuatan baik dan buruk. Jujur membuat orang lain percaya kepada kita.",
+    "role": "narrator"
+  },
+  {
+    "id": "norma-kesopanan",
+    "text": "Norma Kesopanan. Aturan hidup tentang sikap dan tata krama dalam pergaulan sehari-hari. Sumber aturan: Kebiasaan, tata krama, dan nilai kesopanan dalam masyarakat. Contoh pelanggaran: berbicara kasar kepada orang tua. Konsekuensi atau sanksi: Teguran atau berkurangnya penghargaan dari orang lain. Tata krama membuat kita saling menghargai. Berbicara dengan sopan kepada orang tua, guru, dan teman menunjukkan sikap hormat.",
+    "role": "narrator"
+  },
+  {
+    "id": "norma-hukum",
+    "text": "Norma Hukum. Aturan tertulis yang dibuat dan ditetapkan oleh lembaga yang berwenang. Sumber aturan: Peraturan resmi yang berlaku dan ditetapkan oleh lembaga berwenang. Contoh pelanggaran: melanggar peraturan lalu lintas. Konsekuensi atau sanksi: Sanksi resmi sesuai aturan dan jenis pelanggaran yang berlaku. Norma hukum bersifat tertulis dan berlaku untuk semua warga. Menaatinya membuat kehidupan bersama tertib dan aman, misalnya di jalan raya.",
+    "role": "narrator"
+  },
+  {
+    "id": "cerita-1-narasi",
+    "text": "Seorang siswa tiba-tiba masuk ke depan antrean. Siswa yang menyerobot antrean berkata:",
+    "role": "narrator"
+  },
+  {
+    "id": "cerita-1-dialog",
+    "text": "Aku duluan, ya!",
+    "role": "boy"
+  },
+  {
+    "id": "cerita-2-narasi",
+    "text": "Siswa yang sedang mengantre mengingatkannya. Siswa yang sedang mengantre berkata:",
+    "role": "narrator"
+  },
+  {
+    "id": "cerita-2-dialog",
+    "text": "Hei, itu antrean! Kita sudah menunggu.",
+    "role": "girl"
+  },
+  {
+    "id": "cerita-3-narasi",
+    "text": "Teman yang melihat kejadian ragu dan memilih diam. Teman yang melihat kejadian berkata:",
+    "role": "narrator"
+  },
+  {
+    "id": "cerita-3-dialog",
+    "text": "Ah, lebih baik diam saja.",
+    "role": "boy"
+  },
+  {
+    "id": "cerita-4-narasi",
+    "text": "Ketua kelas datang menengahi dan mengajak semua menghargai antrean. Ketua kelas atau penengah berkata:",
+    "role": "narrator"
+  },
+  {
+    "id": "cerita-4-dialog",
+    "text": "Teman-teman, yuk kita hargai antrean. Semua mendapat giliran.",
+    "role": "leader"
+  },
+  {
+    "id": "peran-penyerobot-1",
+    "text": "Siswa yang menyerobot antrean. Terburu-buru dan ingin cepat mendapat makanan, sehingga lupa memikirkan teman yang sudah menunggu. Kamu datang ke kantin dan langsung masuk ke depan antrean. Kalimatmu:",
+    "role": "narrator"
+  },
+  {
+    "id": "peran-penyerobot-dialog",
+    "text": "Aku duluan, ya!",
+    "role": "boy"
+  },
+  {
+    "id": "peran-penyerobot-2",
+    "text": "Tunjukkan sikap terburu-buru saat masuk ke antrean. Dengarkan teguran temanmu. Pikirkan: apakah tindakanku adil? Pada adegan solusi, peragakan cara memperbaiki sikap, misalnya meminta maaf lalu antre di belakang.",
+    "role": "narrator"
+  },
+  {
+    "id": "peran-pengantre-1",
+    "text": "Siswa yang sedang mengantre. Sabar menunggu giliran dan berani mengingatkan teman dengan cara yang baik. Kamu sudah lama mengantre, lalu ada teman yang menyerobot di depanmu. Kalimatmu:",
+    "role": "narrator"
+  },
+  {
+    "id": "peran-pengantre-dialog",
+    "text": "Hei, itu antrean! Kita sudah menunggu.",
+    "role": "girl"
+  },
+  {
+    "id": "peran-pengantre-2",
+    "text": "Ingatkan temanmu dengan suara yang jelas, tetapi tidak marah-marah. Jelaskan mengapa antrean penting bagi semua orang. Pada adegan solusi, terima permintaan maaf temanmu dengan baik.",
+    "role": "narrator"
+  },
+  {
+    "id": "peran-saksi-1",
+    "text": "Teman yang melihat kejadian. Melihat kejadian, tetapi ragu untuk ikut bicara karena takut atau tidak enak hati. Kamu melihat temanmu menyerobot antrean dan temanmu yang lain menegurnya. Kalimatmu:",
+    "role": "narrator"
+  },
+  {
+    "id": "peran-saksi-dialog",
+    "text": "Ah, lebih baik diam saja.",
+    "role": "boy"
+  },
+  {
+    "id": "peran-saksi-2",
+    "text": "Tunjukkan rasa ragu: ingin membantu, tetapi bingung harus berbuat apa. Pikirkan: apakah diam saja adalah pilihan yang tepat? Pada adegan solusi, peragakan sikap peduli, misalnya mendukung teguran dengan sopan atau memanggil ketua kelas.",
+    "role": "narrator"
+  },
+  {
+    "id": "peran-penengah-1",
+    "text": "Ketua kelas atau penengah. Tenang, adil, dan mampu mengajak teman-teman menyelesaikan masalah bersama. Kamu melihat ada keributan kecil di antrean kantin. Kalimatmu:",
+    "role": "narrator"
+  },
+  {
+    "id": "peran-penengah-dialog",
+    "text": "Teman-teman, yuk kita hargai antrean. Semua mendapat giliran.",
+    "role": "leader"
+  },
+  {
+    "id": "peran-penengah-2",
+    "text": "Dekati teman-teman dengan tenang dan tidak menyalahkan siapa pun di depan umum. Ajak semua menghargai antrean dan mengingat aturan bersama. Pastikan masalah selesai dengan adil dan semua kembali rukun.",
+    "role": "narrator"
+  },
+  {
+    "id": "soal-q1",
+    "text": "Di sekolah, beberapa temanmu membuang sampah sembarangan karena merasa tidak ada guru yang melihat. Sikapmu yang paling sesuai dengan norma dan nilai Pancasila adalah. A. Ikut membuang sampah karena tidak ada yang melarang. B. Menegur dengan sopan dan mengajak untuk membuang sampah pada tempatnya. C. Diam saja agar tidak dianggap sok benar. D. Memfoto dan mengirimkannya ke teman lain.",
+    "role": "narrator"
+  },
+  {
+    "id": "soal-q2",
+    "text": "Apa yang dimaksud dengan norma dalam kehidupan sehari-hari? A. Kebiasaan bermain bersama teman. B. Aturan atau pedoman dalam bertingkah laku. C. Keinginan untuk melakukan sesuatu. D. Kegiatan yang dilakukan setiap hari.",
+    "role": "narrator"
+  },
+  {
+    "id": "soal-q3",
+    "text": "Mengapa kita harus menaati norma dalam kehidupan? A. Agar mendapatkan hadiah dari orang lain. B. Agar dapat melakukan segala sesuatu sesuka hati. C. Agar kehidupan menjadi tertib, aman, dan harmonis. D. Agar orang lain selalu mengikuti keinginan kita.",
+    "role": "narrator"
+  },
+  {
+    "id": "soal-q4",
+    "text": "Berikut ini yang merupakan contoh penerapan norma kesopanan di sekolah adalah. A. Berbicara dengan sopan kepada guru. B. Membuang sampah di halaman sekolah. C. Datang terlambat ke sekolah. D. Mengganggu teman saat belajar.",
+    "role": "narrator"
+  },
+  {
+    "id": "soal-q5",
+    "text": "Apa akibat yang dapat terjadi apabila seseorang tidak mematuhi aturan? A. Kehidupan menjadi semakin teratur. B. Lingkungan menjadi lebih nyaman. C. Hubungan antarmanusia semakin harmonis. D. Terjadi ketidaktertiban dan perselisihan.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-analisis",
+    "text": "Analisis. Menguraikan suatu masalah untuk mengetahui sebab, hubungan, dan akibatnya.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-aturan-bersama",
+    "text": "Aturan Bersama. Aturan yang dibuat dan disepakati bersama untuk ditaati oleh semua anggota kelompok.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-eksplanasi",
+    "text": "Eksplanasi. Menjelaskan alasan dari sebuah pendapat atau keputusan dengan jelas dan masuk akal.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-evaluasi",
+    "text": "Evaluasi. Menilai apakah suatu tindakan atau keputusan sudah tepat.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-hak",
+    "text": "Hak. Sesuatu yang patut kita terima, misalnya hak untuk belajar dan bermain dengan aman.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-inferensi",
+    "text": "Inferensi. Menarik kesimpulan dari informasi atau kejadian yang diamati.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-interpretasi",
+    "text": "Interpretasi. Memahami dan menjelaskan makna dari suatu informasi atau kejadian.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-joyful",
+    "text": "Joyful. Menggembirakan. Belajar dengan aktif dan menyenangkan.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-kesepakatan",
+    "text": "Kesepakatan. Hasil keputusan yang disetujui bersama setelah berdiskusi.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-kewajiban",
+    "text": "Kewajiban. Sesuatu yang harus kita lakukan dengan penuh tanggung jawab, misalnya menjaga kebersihan kelas.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-meaningful",
+    "text": "Meaningful. Bermakna. Menghubungkan pelajaran dengan pengalaman nyata sehari-hari.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-mindful",
+    "text": "Mindful. Berkesadaran. Memperhatikan keadaan di sekitar dan berpikir sebelum bertindak.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-musyawarah",
+    "text": "Musyawarah. Berdiskusi bersama untuk mengambil keputusan yang baik bagi semua.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-norma",
+    "text": "Norma. Aturan atau kaidah yang menjadi pedoman perilaku manusia dalam kehidupan bermasyarakat.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-norma-agama",
+    "text": "Norma Agama. Aturan hidup yang berasal dari ajaran Tuhan dan ajaran agama yang dianut.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-norma-hukum",
+    "text": "Norma Hukum. Aturan tertulis yang dibuat dan ditetapkan oleh lembaga yang berwenang.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-norma-kesopanan",
+    "text": "Norma Kesopanan. Aturan hidup tentang sikap dan tata krama dalam pergaulan.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-norma-kesusilaan",
+    "text": "Norma Kesusilaan. Aturan hidup yang berasal dari hati nurani tentang baik dan buruk.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-pembelajaran-mendalam",
+    "text": "Pembelajaran Mendalam. Cara belajar yang berkesadaran (Mindful), bermakna (Meaningful), dan menggembirakan (Joyful). Pada NORMATIF, istilah Deep Learning berarti Pembelajaran Mendalam.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-refleksi-diri",
+    "text": "Refleksi Diri. Memikirkan kembali sikap dan perilaku diri sendiri untuk menjadi lebih baik.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-role-playing",
+    "text": "Role Playing. Bermain peran. Memerankan tokoh dalam sebuah cerita untuk memahami sikap dan solusi yang tepat.",
+    "role": "narrator"
+  },
+  {
+    "id": "istilah-sanksi",
+    "text": "Sanksi. Akibat yang diterima seseorang karena melanggar aturan, misalnya teguran.",
+    "role": "narrator"
+  }
+]

@@ -1,0 +1,48 @@
+/* Design tokens — Bright Classroom Adventure.
+   Base colours follow CLAUDE.md §7.2; "-ink"/"-strong" variants keep text contrast at WCAG AA. */
+:root {
+  --color-navy: #064477;
+  --color-navy-deep: #04335a;
+  --color-blue: #1769a6;
+  --color-sky: #dceffc;
+  --color-sky-soft: #f1f8fd;
+  --color-orange: #f28c28;
+  --color-orange-strong: #dd6b12; /* CTA background: white 19px+ bold text ≥ 3:1 */
+  --color-orange-ink: #b54c06; /* orange text on white ≥ 4.5:1 */
+  --color-orange-soft: #fff0df;
+  --color-ink: #17324d;
+  --color-muted: #587087;
+  --color-surface: #ffffff;
+  --color-border: #c9dded;
+  --color-success: #2e8b57;
+  --color-success-ink: #2a7a4b;
+  --color-success-soft: #e6f5ec;
+  --color-error: #c84c4c;
+  --color-error-ink: #b43f3f;
+  --color-error-soft: #fdecec;
+  --color-gold: #f6c343;
+
+  --font-heading: "Nunito", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 2px 6px rgba(6, 68, 119, 0.08);
+  --shadow: 0 8px 24px rgba(6, 68, 119, 0.1);
+  --shadow-lg: 0 18px 48px rgba(6, 68, 119, 0.2);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --content-width: 1120px;
+  --focus-ring: 0 0 0 3px #ffffff, 0 0 0 6px var(--color-blue);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
