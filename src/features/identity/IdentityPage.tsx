@@ -32,7 +32,15 @@ export function IdentityPage() {
   return (
     <div className="identity">
       <main className="identity__card" id="konten">
-        <Art id="guide" className="identity__art" decorative />
+        <div className="identity__visual">
+          <div className="identity__intro" aria-hidden="true">
+            <span className="identity__cloud identity__cloud--a" />
+            <span className="identity__cloud identity__cloud--b" />
+            <p className="identity__brand">NORMATIF</p>
+            <p className="identity__tagline">Belajar Norma, Membangun Karakter, Menjadi Warga Cilik yang Kritis!</p>
+          </div>
+          <Art id="guide" className="identity__art" decorative />
+        </div>
         <div className="identity__body">
           <p className="eyebrow">NORMATIF · Pendidikan Pancasila Kelas V</p>
           <h1 className="identity__title">

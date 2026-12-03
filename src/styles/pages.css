@@ -392,20 +392,95 @@
   box-shadow: var(--shadow-lg);
 }
 
+/* Left column: sky band with the whole 4:3 picture at the bottom, so nothing is cropped at any height. */
+.identity__visual {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  background: linear-gradient(180deg, #c9e5f9 0%, #d6ecfb 100%);
+}
+
 .identity__art {
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
-  object-position: top;
-  background: var(--color-sky);
+  width: min(100%, 340px);
+  background: transparent;
+}
+
+.identity__intro {
+  display: none;
 }
 
 @media (min-width: 760px) {
   .identity__card {
     grid-template-columns: 0.8fr 1.2fr;
   }
+  .identity__visual {
+    justify-content: space-between;
+  }
   .identity__art {
-    height: 100%;
+    width: 100%;
+  }
+  .identity__intro {
+    position: relative;
+    display: grid;
+    gap: 10px;
+    flex: 1;
+    align-content: center;
+    width: 100%;
+    padding: 40px 32px 8px;
+    text-align: center;
+  }
+  .identity__brand {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 3vw, 2.6rem);
+    font-weight: 900;
+    letter-spacing: 0.04em;
+    color: var(--color-navy);
+  }
+  .identity__tagline {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 800;
+    line-height: 1.4;
+    color: var(--color-blue);
+  }
+  .identity__cloud {
+    position: absolute;
+    width: 90px;
+    height: 30px;
+    border-radius: 999px;
+    background: #fff;
+    opacity: 0.85;
+    animation: drift 14s ease-in-out infinite alternate;
+  }
+  .identity__cloud::before {
+    content: "";
+    position: absolute;
+    left: 18px;
+    top: -16px;
+    width: 42px;
+    height: 36px;
+    border-radius: 50%;
+    background: inherit;
+  }
+  .identity__cloud--a {
+    top: 26px;
+    left: 18px;
+  }
+  .identity__cloud--b {
+    right: 20px;
+    bottom: 18%;
+    width: 66px;
+    height: 24px;
+    animation-duration: 18s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .identity__cloud {
+    animation: none;
   }
 }
 
@@ -1530,7 +1605,7 @@
 
 .comic__panel .art {
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 4 / 3;
 }
 
 .comic__text {
