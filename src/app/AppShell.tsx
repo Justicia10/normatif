@@ -7,6 +7,7 @@ import { BadgeToast } from "../features/badges/BadgeToast";
 import { useStopNarrationOnLeave } from "../hooks/useSpeech";
 import { useSession } from "../state/SessionContext";
 import { flowIndex, learningFlow } from "../lib/sections";
+import { worldOf } from "../lib/theme";
 
 /** Layout for every page after the identity form: top bar, progress, main area. */
 export function AppShell({ children }: { children: ReactNode }) {
@@ -23,7 +24,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   }, [pathname]);
 
   return (
-    <div className="shell">
+    <div className="shell" data-world={worldOf(pathname)}>
       <a className="skip-link" href="#konten">
         Lewati ke isi halaman
       </a>
@@ -58,7 +59,7 @@ export function AppShell({ children }: { children: ReactNode }) {
                   : data.quiz.submittedAt !== null;
                 const current = i === index;
                 return (
-                  <li key={page.path} className={`flowbar__item${current ? " is-current" : ""}${done ? " is-done" : ""}`}>
+                  <li key={page.path} data-world={worldOf(page.path)} className={`flowbar__item${current ? " is-current" : ""}${done ? " is-done" : ""}`}>
                     <Link to={page.path} aria-current={current ? "step" : undefined}>
                       <span className="flowbar__dot" aria-hidden="true">
                         {done ? <Check /> : i + 1}

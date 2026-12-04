@@ -25,6 +25,7 @@ import { scoreQuiz } from "../../lib/scoring";
 import { quizQuestions } from "../../data/quiz";
 import type { SectionId } from "../../types";
 import { Art } from "../../art/Art";
+import { worldOf } from "../../lib/theme";
 
 type MenuItem = {
   to: string;
@@ -117,7 +118,7 @@ export function MainMenuPage() {
             const Icon = item.icon;
             return (
               <li key={item.to}>
-                <Link to={item.to} className={`menu-card menu-card--${item.tone}`}>
+                <Link to={item.to} className={`menu-card menu-card--${item.tone}`} data-world={worldOf(item.to)}>
                   <span className="menu-card__icon" aria-hidden="true">
                     <Icon />
                   </span>
@@ -137,7 +138,7 @@ export function MainMenuPage() {
             );
           })}
           <li>
-            <Link to="/refleksi" className="menu-card menu-card--orange">
+            <Link to="/refleksi" className="menu-card menu-card--orange" data-world="refleksi">
               <span className="menu-card__icon" aria-hidden="true">
                 <NotebookPen />
               </span>

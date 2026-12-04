@@ -10,6 +10,7 @@ import "./styles/global.css";
 import "./styles/components.css";
 import "./styles/pages.css";
 import "./styles/motion.css";
+import "./styles/theme.css";
 import "./styles/print.css";
 import { App } from "./app/App";
 import { SessionProvider } from "./state/SessionContext";

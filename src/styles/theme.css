@@ -1,0 +1,290 @@
+/* =====================================================================
+   Colour worlds — "Buku Stiker Petualangan"
+   Every part of NORMATIF has its own colour (set by data-world on .shell,
+   see src/lib/theme.ts). Cards look like stickers in an exercise book:
+   thick coloured outline, a chunky shadow and small doodles.
+   Text always stays dark on light paper, or white on deep colour, for contrast.
+   ===================================================================== */
+
+[data-world] {
+  --w: #1e88e5;        /* main colour (outlines, icons) */
+  --w-deep: #0d5aa7;   /* white text sits on this (≥ 4.5 : 1) */
+  --w-soft: #e1f0fd;   /* paper tint */
+  --w-line: #a9d1f5;   /* outlines and sticker shadows */
+  --w-ink: #0b4a8a;    /* dark text in this colour */
+}
+
+[data-world="bab-1"] {
+  --w: #f4b400;
+  --w-deep: #94560a;
+  --w-soft: #fff6d6;
+  --w-line: #f7d774;
+  --w-ink: #7a4500;
+}
+
+[data-world="bab-2"] {
+  --w: #2fb37a;
+  --w-deep: #156b45;
+  --w-soft: #e3f7ec;
+  --w-line: #9fdcbd;
+  --w-ink: #125c3b;
+}
+
+[data-world="bab-3"] {
+  --w: #7b5cc4;
+  --w-deep: #57399e;
+  --w-soft: #efe9fb;
+  --w-line: #cbbcef;
+  --w-ink: #4a2f8c;
+}
+
+[data-world="bab-4"] {
+  --w: #f0645a;
+  --w-deep: #b0362e;
+  --w-soft: #ffe9e6;
+  --w-line: #f8b6af;
+  --w-ink: #9a2c25;
+}
+
+[data-world="refleksi"] {
+  --w: #e85a9a;
+  --w-deep: #a8306a;
+  --w-soft: #fde6f1;
+  --w-line: #f5b3d1;
+  --w-ink: #8f2459;
+}
+
+[data-world="menu"] {
+  --w: #f28c28;
+  --w-deep: #064477;
+  --w-soft: #fff3e2;
+  --w-line: #f6c79c;
+  --w-ink: #064477;
+}
+
+/* ---------- Page background: tinted paper with confetti doodles ---------- */
+.shell[data-world] {
+  background-color: var(--w-soft);
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='.5'%3E%3Cpath d='M30 40l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z' stroke='%23f4b400'/%3E%3Cpath d='M150 30c8-8 18 2 10 10s2 18 10 10' stroke='%232fb37a'/%3E%3Ccircle cx='180' cy='120' r='6' stroke='%237b5cc4'/%3E%3Cpath d='M60 150c0-6 8-9 12-4 4-5 12-2 12 4 0 7-12 13-12 13s-12-6-12-13z' stroke='%23e85a9a'/%3E%3Cpath d='M120 190l14-6M127 180l0 14' stroke='%23f0645a'/%3E%3Ccircle cx='100' cy='90' r='3' fill='%231e88e5' stroke='none'/%3E%3Cpath d='M190 190l-6 10h12z' stroke='%231e88e5'/%3E%3C/g%3E%3C/svg%3E"),
+    radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--w-line) 55%, transparent) 1.4px, transparent 1.6px);
+  background-size: 220px 220px, 22px 22px;
+  transition: background-color 0.25s var(--ease);
+}
+
+/* Rainbow ribbon under the top bar: one stripe per chapter colour. */
+.topbar {
+  border-bottom: 0;
+}
+
+.topbar::after {
+  content: "";
+  display: block;
+  height: 6px;
+  background: linear-gradient(
+    90deg,
+    #f4b400 0 20%,
+    #2fb37a 20% 40%,
+    #7b5cc4 40% 60%,
+    #f0645a 60% 80%,
+    #e85a9a 80% 100%
+  );
+}
+
+/* ---------- Sticker cards ---------- */
+.shell .card {
+  position: relative;
+  background: var(--color-surface);
+  border: 3px solid var(--w-line);
+  border-radius: 24px;
+  box-shadow: 0 7px 0 var(--w-line);
+}
+
+.shell .card--orange {
+  border-color: #f6c79c;
+  background: linear-gradient(180deg, #fff 0%, #fff8ee 100%);
+  box-shadow: 0 7px 0 #f6c79c;
+}
+
+/* A little tape strip holding each section card to the page. */
+.shell section.card::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  width: 84px;
+  height: 22px;
+  translate: -50% 0;
+  rotate: -3deg;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--w) 38%, #fff);
+  opacity: 0.85;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.06);
+  pointer-events: none;
+}
+
+.shell section.card:nth-of-type(even)::before {
+  rotate: 4deg;
+  left: 38%;
+}
+
+/* A doodle star in the corner of every other card. */
+.shell section.card:nth-of-type(odd)::after {
+  content: "";
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  width: 30px;
+  height: 30px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath d='M15 2l3.6 8 8.4.8-6.4 5.6 1.9 8.6L15 20.6 7.5 25l1.9-8.6L3 10.8l8.4-.8z' fill='%23ffd54a' stroke='%23e0a400' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+  rotate: 12deg;
+  pointer-events: none;
+}
+
+/* ---------- Section titles: icon sticker in the world colour ---------- */
+.shell .section-title__icon {
+  border-radius: 14px;
+  background: var(--w);
+  color: #fff;
+  rotate: -6deg;
+  box-shadow: 0 4px 0 var(--w-deep);
+}
+
+[data-world="bab-1"] .section-title__icon {
+  color: #4a2a00; /* yellow is light: use dark icon for contrast */
+}
+
+.shell .section-title--orange .section-title__icon {
+  background: var(--color-orange-strong);
+  color: #fff;
+  box-shadow: 0 4px 0 var(--color-orange-ink);
+  rotate: 5deg;
+}
+
+.shell .section-title {
+  color: var(--w-ink);
+}
+
+/* ---------- Chapter hero in the world colour ---------- */
+.shell .hero {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' opacity='.16'%3E%3Cpath d='M20 30l3 7 8 1-6 5 2 8-7-4-7 4 2-8-6-5 8-1z'/%3E%3Cpath d='M110 20c6-6 14 2 8 8s2 14 8 8'/%3E%3Ccircle cx='130' cy='110' r='7'/%3E%3Cpath d='M40 120c0-5 6-7 9-3 3-4 9-2 9 3 0 6-9 10-9 10s-9-4-9-10z'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(135deg, var(--w-deep) 0%, var(--w-deep) 35%, color-mix(in srgb, var(--w-deep) 50%, var(--w)) 100%);
+  background-size: 160px 160px, auto;
+  border: 3px solid color-mix(in srgb, var(--w-deep) 80%, #000);
+  border-radius: 28px;
+  box-shadow: 0 8px 0 color-mix(in srgb, var(--w-deep) 70%, #000);
+}
+
+.shell .hero::after {
+  border-color: color-mix(in srgb, var(--w) 45%, transparent);
+}
+
+.shell .hero__badge {
+  color: var(--w-deep);
+  rotate: -4deg;
+  box-shadow: 0 5px 0 color-mix(in srgb, var(--w-deep) 60%, #000);
+}
+
+/* ---------- Progress bar: each step wears its own chapter colour ---------- */
+.flowbar__item[data-world] .flowbar__dot {
+  border-color: var(--w);
+  color: var(--w-ink);
+  background: var(--w-soft);
+}
+
+.flowbar__item[data-world].is-done .flowbar__dot {
+  border-color: var(--w-deep);
+  background: var(--w-deep);
+  color: #fff;
+}
+
+.flowbar__item[data-world].is-current a {
+  background: var(--w-deep);
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--w-deep) 65%, #000);
+}
+
+.flowbar__item[data-world].is-current .flowbar__dot {
+  border-color: #fff;
+  background: #fff;
+  color: var(--w-deep);
+}
+
+/* ---------- Main menu: every card is a coloured book cover ---------- */
+.menu-card[data-world] {
+  border: 3px solid var(--w-line);
+  background:
+    linear-gradient(180deg, var(--w-soft) 0 46px, #fff 46px);
+  box-shadow: 0 6px 0 var(--w-line);
+}
+
+.menu-card[data-world]:hover {
+  border-color: var(--w);
+  box-shadow: 0 9px 0 var(--w);
+}
+
+.menu-card[data-world]:active {
+  box-shadow: 0 2px 0 var(--w-line);
+}
+
+.menu-card[data-world] .menu-card__icon {
+  background: var(--w);
+  color: #fff;
+  rotate: -5deg;
+  box-shadow: 0 4px 0 var(--w-deep);
+}
+
+.menu-card[data-world="bab-1"] .menu-card__icon {
+  color: #4a2a00;
+}
+
+.menu-card[data-world] .menu-card__title {
+  color: var(--w-ink);
+}
+
+/* Big lesson cards stand out from the helper links. */
+.menu-card[data-world="info"] .menu-card__icon {
+  rotate: 4deg;
+}
+
+/* ---------- Buttons and chips pick up the world colour ---------- */
+.shell .num:not(.num--orange) {
+  background: var(--w-deep);
+}
+
+.shell .btn-primary {
+  --btn-bg: var(--w-deep);
+  --btn-edge: color-mix(in srgb, var(--w-deep) 65%, #000);
+}
+
+@media (max-width: 640px) {
+  /* Small screens: keep the corner star away from card titles. */
+  .shell section.card:nth-of-type(odd)::after {
+    top: -10px;
+    right: -6px;
+    width: 26px;
+    height: 26px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shell[data-world] {
+    transition: none;
+  }
+}
+
+@media print {
+  .shell[data-world] {
+    background: #fff;
+  }
+  .shell .card {
+    box-shadow: none;
+    border: 1px solid #999;
+  }
+  .shell section.card::before,
+  .shell section.card::after,
+  .topbar::after {
+    display: none;
+  }
+}
