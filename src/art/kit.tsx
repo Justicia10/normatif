@@ -105,7 +105,7 @@ export function Kid({
   hairColor = HAIR[0],
   hijabColor = "#ffffff",
   shirt = "#ffffff",
-  bottom = "shorts",
+  bottom: bottomProp = "shorts",
   bottomColor = RED,
   school = true,
   expression = "smile",
@@ -125,6 +125,9 @@ export function Kid({
   const headY = torsoTop - 30;
   const arms = POSES[pose];
   const sleeve = shirt;
+  // A character in a hijab is always dressed modestly: long sleeves and an ankle-length skirt (or trousers).
+  const modest = hair === "hijab";
+  const bottom = modest && (bottomProp === "skirt" || bottomProp === "shorts") ? "longskirt" : bottomProp;
   const long = bottom === "pants" || bottom === "longskirt";
 
   return (
@@ -159,7 +162,7 @@ export function Kid({
         )}
 
         {/* arms behind the body for "behind" pose */}
-        {pose === "behind" && <Arm side={1} y={shoulderY} spec={arms.right} sleeve={sleeve} skin={skin} item={handItem} />}
+        {pose === "behind" && <Arm side={1} y={shoulderY} spec={arms.right} sleeve={sleeve} skin={skin} item={handItem} longSleeve={modest} />}
 
         {/* torso */}
         <rect x="-22" y={torsoTop} width="44" height={torsoH} rx="13" fill={shirt} stroke={INK} strokeWidth={SW} />
@@ -183,8 +186,10 @@ export function Kid({
         <rect x="-5" y={torsoTop - 8} width="10" height="10" fill={skin} />
 
         {/* arms */}
-        <Arm side={-1} y={shoulderY} spec={arms.left} sleeve={sleeve} skin={skin} />
-        {pose !== "behind" && <Arm side={1} y={shoulderY} spec={arms.right} sleeve={sleeve} skin={skin} item={handItem} />}
+        <Arm side={-1} y={shoulderY} spec={arms.left} sleeve={sleeve} skin={skin} longSleeve={modest} />
+        {pose !== "behind" && (
+          <Arm side={1} y={shoulderY} spec={arms.right} sleeve={sleeve} skin={skin} item={handItem} longSleeve={modest} />
+        )}
 
         {/* head */}
         <g transform={`translate(0 ${headY})`}>
@@ -209,6 +214,7 @@ function Arm({
   sleeve,
   skin,
   item,
+  longSleeve = false,
 }: {
   side: 1 | -1;
   y: number;
@@ -216,6 +222,8 @@ function Arm({
   sleeve: string;
   skin: string;
   item?: ReactNode;
+  /** Sleeve down to the wrist: only the hand shows. */
+  longSleeve?: boolean;
 }) {
   const upper = spec.upper;
   return (
@@ -223,7 +231,16 @@ function Arm({
       <g className={spec.anim}>
         <rect x="-6.5" y="-4" width="13" height="24" rx="6.5" fill={sleeve} stroke={INK} strokeWidth={SW} />
         <g transform={`translate(0 18) rotate(${spec.bend ?? 0})`}>
-          <rect x="-5" y="-2" width="10" height="18" rx="5" fill={skin} stroke={INK} strokeWidth={SW} />
+          <rect
+            x={longSleeve ? -6 : -5}
+            y="-2"
+            width={longSleeve ? 12 : 10}
+            height="18"
+            rx={longSleeve ? 6 : 5}
+            fill={longSleeve ? sleeve : skin}
+            stroke={INK}
+            strokeWidth={SW}
+          />
           <circle cx="0" cy="18" r="6.2" fill={skin} stroke={INK} strokeWidth={SW} />
           {item && <g transform="translate(0 22)">{item}</g>}
         </g>

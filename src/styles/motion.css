@@ -1221,3 +1221,32 @@ body {
   font-size: 16px;
   font-weight: 800;
 }
+
+/* ---------- Background music switch ---------- */
+.music-toggle {
+  position: relative;
+}
+.music-toggle + .sound-toggle {
+  margin-left: 0;
+}
+.music-toggle.is-off::after {
+  content: "";
+  position: absolute;
+  width: 26px;
+  height: 2.5px;
+  border-radius: 2px;
+  background: currentColor;
+  transform: rotate(-45deg);
+}
+.music-toggle--floating {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 40;
+  box-shadow: 0 6px 18px rgba(6, 68, 119, 0.2);
+}
+@media print {
+  .music-toggle--floating {
+    display: none;
+  }
+}

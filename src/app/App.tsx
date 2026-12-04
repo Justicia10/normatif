@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { useEffect, type ReactNode } from "react";
 import { Link, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { useSession } from "../state/SessionContext";
 import { AppShell } from "./AppShell";
@@ -15,10 +15,14 @@ import { QuizPage } from "../features/quiz/QuizPage";
 import { ResultPage } from "../features/quiz/ResultPage";
 import { ReflectionPage } from "../features/reflection/ReflectionPage";
 import { GlossaryPage } from "../features/glossary/GlossaryPage";
+import { HomePage } from "../features/home/HomePage";
+import { DeveloperPage } from "../features/home/DeveloperPage";
 import { PrintSummary } from "../components/PrintSummary";
 import { Backdrop } from "../components/Backdrop";
 import { ReadingBar } from "../components/ReadingBar";
 import { Gallery } from "../art/Gallery";
+import { MusicToggle } from "../components/MusicToggle";
+import { initMusic } from "../audio/music";
 import { FilmStage } from "../art/FilmStage";
 
 /** Learning pages need the student's name and class first (L-02 before L-03). */
@@ -44,6 +48,8 @@ function NotFound() {
 }
 
 const guarded: Array<[string, ReactNode]> = [
+  ["/beranda", <HomePage />],
+  ["/pengembang", <DeveloperPage />],
   ["/menu", <MainMenuPage />],
   ["/daftar-isi", <TableOfContentsPage />],
   ["/petunjuk", <GuidePage />],
@@ -58,6 +64,11 @@ const guarded: Array<[string, ReactNode]> = [
 ];
 
 export function App() {
+  const { pathname } = useLocation();
+  useEffect(() => initMusic(), []);
+  // Pages without the top bar get a small floating music switch.
+  const bare = pathname === "/" || pathname === "/identitas";
+
   return (
     <>
       <div className="screen-only">
@@ -80,6 +91,7 @@ export function App() {
           />
         </Routes>
         <ReadingBar />
+        {bare && <MusicToggle className="music-toggle--floating" />}
       </div>
       <PrintSummary />
     </>

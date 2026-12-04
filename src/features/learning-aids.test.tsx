@@ -103,3 +103,19 @@ describe("Bab 1 pemantik video", () => {
     for (const q of pemantikQuestions) expect(last).toContain(q);
   });
 });
+
+describe("background music", () => {
+  it("remembers the on/off choice and never throws without Web Audio", async () => {
+    const { isMusicOn, setMusicOn, startMusic, duckMusic } = await import("../audio/music");
+    expect(isMusicOn()).toBe(true);
+    setMusicOn(false);
+    expect(window.localStorage.getItem("normatif:v1:music")).toBe("off");
+    expect(isMusicOn()).toBe(false);
+    setMusicOn(true);
+    expect(() => {
+      startMusic();
+      duckMusic("video", true);
+      duckMusic("video", false);
+    }).not.toThrow();
+  });
+});

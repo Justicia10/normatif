@@ -25,8 +25,8 @@ lalu memublikasikan `dist/` ke GitHub Pages. Di Settings → Pages repository, S
 
 ## Alur
 
-Cover → Identitas (nama + kelas) → Menu Utama → Petunjuk → CP/TP/ITP → Bab 1 → Bab 2 → Bab 3 → Bab 4 (kuis)
-→ Hasil (skor ≥ 75: apresiasi; < 75: remedial) → Jurnal Refleksi dan Komitmen. Glosarium dapat dibuka dari menu.
+Cover → Identitas (nama + kelas) → Beranda (dengan tautan Profil Pengembang) → Menu Utama → Petunjuk → CP/TP/ITP → Bab 1 → Bab 2 → Bab 3 → Bab 4 (kuis)
+→ Hasil (skor ≥ 75: apresiasi; < 75: remedial) → Jurnal Refleksi dan Komitmen. Glosarium dapat dibuka dari menu. Profil pengembang ada di `src/data/developer.ts`.
 
 ## Lokasi konten (untuk revisi guru/pengembang)
 
@@ -83,6 +83,17 @@ Untuk menambah soal (5–10 atau lebih), tambahkan objek ke `quizQuestions`. Sko
   - Cara membuat ulang: jalankan `npm run dev`, lalu `npm run narration:export`, lalu `python scripts/make_film.py`.
     Langkah ini membutuhkan `pip install edge-tts playwright imageio-ffmpeg` dan Microsoft Edge. Jangan mengubah file
     selama video dibuat, karena halaman akan dimuat ulang.
+- **Musik latar** (`public/audio/music/ambient.mp3`, 64 detik, diputar berulang tanpa jeda).
+  - Musiknya ciptaan sendiri: dibuat dengan `python scripts/make_music.py`, tanpa sampel atau musik dari internet.
+  - Musik mulai pada klik, sentuhan, atau tombol keyboard pertama, karena browser tidak mengizinkan suara sebelum
+    ada interaksi. Musik menemani semua halaman dengan volume pelan.
+  - Musik otomatis mengecil saat narasi atau video sedang diputar.
+  - Tombol musik ada di bilah atas, dan di pojok kanan atas pada halaman cover dan identitas. Pilihan nyala/mati diingat
+    di perangkat (`normatif:v1:music`).
+  - Catatan: `CLAUDE.md` melarang musik otomatis, tetapi pengembang meminta musik latar. Jalan tengahnya: musik tidak
+    berbunyi sebelum ada interaksi, volumenya rendah, dan selalu bisa dimatikan.
+- **Pakaian tokoh berkerudung.** Setiap tokoh berkerudung otomatis memakai baju lengan panjang dan rok panjang
+  (`Kid` di `src/art/kit.tsx`), sehingga konsisten di semua ilustrasi dan video.
 - Semua animasi berhenti jika perangkat memakai pengaturan "kurangi gerakan" (`prefers-reduced-motion`).
 
 ## Konten yang perlu divalidasi guru

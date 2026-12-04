@@ -14,7 +14,7 @@ function storageWithProfile(mutate?: (s: ReturnType<typeof createDefaultSession>
 }
 
 describe("NORMATIF app", () => {
-  it("cover → identity (with friendly validation) → main menu", async () => {
+  it("cover → identity (with friendly validation) → beranda → main menu", async () => {
     const user = userEvent.setup();
     const storage = memoryStorage();
     renderApp("/", storage);
@@ -31,11 +31,25 @@ describe("NORMATIF app", () => {
     await user.type(screen.getByLabelText("Kelas"), "V A");
     await user.click(screen.getByRole("button", { name: /Lanjut/ }));
 
+    expect(await screen.findByRole("heading", { name: /Selamat datang di NORMATIF/ })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /Profil Pengembang/ })).toBeInTheDocument();
+    await user.click(screen.getByRole("link", { name: /Mulai Belajar/ }));
+
     expect(await screen.findByRole("heading", { name: /^Halo/ })).toBeInTheDocument();
     for (const name of [/Daftar Isi/, /CP, TP, dan ITP/, /^Bab 1/, /^Bab 2/, /Petunjuk Penggunaan/, /^Bab 3/, /^Bab 4/, /Glosarium/]) {
       expect(screen.getAllByRole("link", { name }).length).toBeGreaterThan(0);
     }
     expect(JSON.parse(storage.data[STORAGE_KEY]).profile).toEqual({ fullName: "Siti Aminah", className: "V A" });
+  });
+
+  it("Beranda opens the developer profile and comes back", async () => {
+    const user = userEvent.setup();
+    renderApp("/beranda", storageWithProfile());
+    await user.click(screen.getByRole("link", { name: /Profil Pengembang/ }));
+    expect(await screen.findByRole("heading", { name: /Tentang Pengembang/ })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Sabil Huda Ulil Albab" })).toBeInTheDocument();
+    await user.click(screen.getByRole("link", { name: /Kembali ke Beranda/ }));
+    expect(await screen.findByRole("heading", { name: /Selamat datang di NORMATIF/ })).toBeInTheDocument();
   });
 
   it("redirects to the identity form when no student is set", () => {

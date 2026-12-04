@@ -2,6 +2,7 @@ import { useEffect, useRef, type ReactNode } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Check, Home, TriangleAlert } from "lucide-react";
 import { SoundToggle } from "../components/SoundToggle";
+import { MusicToggle } from "../components/MusicToggle";
 import { BadgeToast } from "../features/badges/BadgeToast";
 import { useStopNarrationOnLeave } from "../hooks/useSpeech";
 import { useSession } from "../state/SessionContext";
@@ -28,7 +29,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       </a>
       <header className="topbar">
         <div className="topbar__inner">
-          <Link to="/menu" className="brand" aria-label="NORMATIF, ke Menu Utama">
+          <Link to="/beranda" className="brand" aria-label="NORMATIF, ke Beranda">
             <span className="brand__mark" aria-hidden="true">N</span>
             <span className="brand__text">
               <strong>NORMATIF</strong>
@@ -41,6 +42,7 @@ export function AppShell({ children }: { children: ReactNode }) {
               {data.profile.fullName} <span aria-hidden="true">·</span> {data.profile.className}
             </p>
           )}
+          <MusicToggle />
           <SoundToggle />
           <Link to="/menu" className="btn btn-primary btn-sm topbar__menu">
             <Home aria-hidden="true" />

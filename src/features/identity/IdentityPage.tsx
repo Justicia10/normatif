@@ -11,7 +11,7 @@ export function IdentityPage() {
   const { data, dispatch } = useSession();
   const navigate = useNavigate();
   const location = useLocation();
-  const returnTo = (location.state as { from?: string } | null)?.from ?? "/menu";
+  const returnTo = (location.state as { from?: string } | null)?.from ?? "/beranda";
 
   const [fullName, setFullName] = useState(data.profile?.fullName ?? "");
   const [className, setClassName] = useState(data.profile?.className ?? "");

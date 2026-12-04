@@ -29,7 +29,7 @@ export function CoverPage() {
             pelanggaran norma, bermain peran, mengerjakan kuis, lalu menulis refleksi dan janji aksi nyata.
           </p>
           <div className="cover__actions">
-            <Link to={returning ? "/menu" : "/identitas"} className="btn btn-cta btn-xl">
+            <Link to={returning ? "/beranda" : "/identitas"} className="btn btn-cta btn-xl">
               <span className="btn-xl__icon" aria-hidden="true">
                 <Play />
               </span>

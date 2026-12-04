@@ -19,6 +19,7 @@ import { Art } from "../../art/Art";
 import { playSfx } from "../../audio/sfx";
 import { discussionClips, whatIsNormClips } from "../../audio/clips";
 import { stopNarrator } from "../../audio/voice";
+import { duckMusic } from "../../audio/music";
 import { GlossaryText } from "../../components/GlossaryText";
 
 const conceptIcons = { pengertian: BookOpen, tujuan: Target, manfaat: Users, pentingnya: ShieldCheck } as const;
@@ -29,6 +30,8 @@ export function ChapterOnePage() {
   const [modal, setModal] = useState<"apa" | "pembahasan" | null>(null);
   useEffect(() => dispatch({ type: "visit", section: "bab-1" }), [dispatch]);
 
+  // If the page is left while the video plays, let the background music return to normal.
+  useEffect(() => () => duckMusic("video", false), []);
   const judged = phenomenonScenes.filter((s) => data.chapterOne.sceneJudgements[s.id]).length;
   const judgedRight = phenomenonScenes.filter((s) => data.chapterOne.sceneJudgements[s.id] === s.answer).length;
   const remaining: string[] = [];
@@ -60,7 +63,12 @@ export function ChapterOnePage() {
               playsInline
               poster={chapterOne.videoPosterSrc}
               src={chapterOne.videoSrc}
-              onPlay={stopNarrator}
+              onPlay={() => {
+                stopNarrator();
+                duckMusic("video", true);
+              }}
+              onPause={() => duckMusic("video", false)}
+              onEnded={() => duckMusic("video", false)}
             >
               {chapterOne.videoCaptionsSrc && (
                 <track kind="captions" srcLang="id" label="Bahasa Indonesia" src={chapterOne.videoCaptionsSrc} />
